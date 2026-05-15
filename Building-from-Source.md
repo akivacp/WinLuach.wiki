@@ -24,7 +24,7 @@ When installing or modifying Visual Studio, ensure these workloads are selected:
 ## Cloning the Repository
 
 ```bash
-git clone https://github.com/<your-username>/WinLuach.git
+git clone https://github.com/akivacp/WinLuach.git
 cd WinLuach
 ```
 
