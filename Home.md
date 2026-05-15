@@ -2,7 +2,8 @@
 
 **WinLuach** is a feature-rich Hebrew/Gregorian dual calendar application for Windows. It provides a synchronized month-grid view of both the civil and Hebrew calendars, comprehensive halachic (Jewish law) time calculations, holiday and Torah portion display, daily learning cycle tracking, personal event management, and a fully customizable system tray icon showing the Hebrew date.
 
-![WinLuach Screenshot](../WinLuachScreenShot.png)
+![WinLuach Screenshot](https://github.com/akivacp/WinLuach/raw/master/WinLuachScreenShot.png)
+
 
 ---
 
@@ -33,7 +34,7 @@
 - **Platform:** Windows 10/11 (x86 and x64)
 - **Language:** C++ / MFC (no runtime dependencies)
 - **Version:** 0.8.39
-- **License:** [MIT](../LICENSE)
+- **License:** [MIT](https://github.com/akivacp/WinLuach/raw/master/LICENSE)
 
 ### Core Capabilities
 
